@@ -44,10 +44,10 @@ For example:
 
 ### Configurations ###
 You can use these files as examples or templates.
-  * [uv-5r-factory.conf](https://code.google.com/p/baoclone/source/browse/examples/uv-5r-factory.conf) - Factory configuration for UV-5R.
-  * [uv-b5-factory.conf](https://code.google.com/p/baoclone/source/browse/examples/uv-b5-factory.conf) - Factory configuration for UV-B5.
-  * [bf-888s-factory.conf](https://code.google.com/p/baoclone/source/browse/examples/bf-888s-factory.conf) - Factory configuration for BF-888S.
-  * [uv-5r-sunnyvale.conf](https://code.google.com/p/baoclone/source/browse/examples/uv-5r-sunnyvale.conf), [uv-b5-sunnyvale.conf](https://code.google.com/p/baoclone/source/browse/examples/uv-b5-sunnyvale.conf), [bf-888s-sunnyvale.conf](https://code.google.com/p/baoclone/source/browse/examples/bf-888s-sunnyvale.conf), [ft-60r-sunnyvale.conf](https://code.google.com/p/baoclone/source/browse/examples/ft-60r-sunnyvale.conf) - Configurations of my personal handhelds for south SF Bay Area, CA.
+  * [uv-5r-factory.conf](https://github.com/sergev/baoclone/blob/master/examples/uv-5r-factory.conf) - Factory configuration for UV-5R.
+  * [uv-b5-factory.conf](https://github.com/sergev/baoclone/blob/master/examples/uv-b5-factory.conf) - Factory configuration for UV-B5.
+  * [bf-888s-factory.conf](https://github.com/sergev/baoclone/blob/master/examples/bf-888s-factory.conf) - Factory configuration for BF-888S.
+  * [uv-5r-sunnyvale.conf](https://github.com/sergev/baoclone/blob/master/examples/uv-5r-sunnyvale.conf), [uv-b5-sunnyvale.conf](https://github.com/sergev/baoclone/blob/master/examples/uv-b5-sunnyvale.conf), [bf-888s-sunnyvale.conf](https://github.com/sergev/baoclone/blob/master/examples/bf-888s-sunnyvale.conf), [ft-60r-sunnyvale.conf](https://github.com/sergev/baoclone/blob/master/examples/ft-60r-sunnyvale.conf) - Configurations of my personal handhelds for south SF Bay Area, CA.
 
 ### Sources ###
 
