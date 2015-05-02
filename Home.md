@@ -6,7 +6,7 @@ Baoclone is a utility for programming Baofeng radios via a serial or USB program
   * [Yaesu FT-60R](Yaesu-FT-60R)
 
 ### Download ###
-  * [baoclone-1.3.zip](http://wiki.baoclone.googlecode.com/git/files/baoclone-1.3.zip) (117 kbytes) - Baoclone release 1.3 binaries for Windows, Linux and Mac OS X.
+  * [baoclone-1.3.zip](https://raw.githubusercontent.com/wiki/sergev/baoclone/files/baoclone-1.3.zip) (117 kbytes) - Baoclone release 1.3 binaries for Windows, Linux and Mac OS X.
 
 ### Usage ###
 

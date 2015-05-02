@@ -1,7 +1,7 @@
 # Yaesu FT-60R #
 You can use baoclone utility for programming the Yaesu FT-60 handheld transceiver.
 
-[![](http://wiki.baoclone.googlecode.com/git/files/ft-60r.jpg)](http://www.yaesu.com/indexVS.cfm?cmd=DisplayProducts&ProdCatID=111&encProdID=6EC43B29CEF0EC2B4E19BB7371688B7F&DivisionID=65&isArchived=0)[![](http://wiki.baoclone.googlecode.com/git/files/cable-ft-60r.jpg)](http://www.ebay.com/itm/RIB-less-USB-Programming-Cable-for-Yaesu-Vertex-FT-60R-VX-6E-VX-6R-VX-7E-VX-7R-/400450667709)
+[![](https://raw.githubusercontent.com/wiki/sergev/baoclone/files/ft-60r.jpg)](http://www.yaesu.com/indexVS.cfm?cmd=DisplayProducts&ProdCatID=111&encProdID=6EC43B29CEF0EC2B4E19BB7371688B7F&DivisionID=65&isArchived=0)[![](https://raw.githubusercontent.com/wiki/sergev/baoclone//files/cable-ft-60r.jpg)](http://www.ebay.com/itm/RIB-less-USB-Programming-Cable-for-Yaesu-Vertex-FT-60R-VX-6E-VX-6R-VX-7E-VX-7R-/400450667709)
 
   * [Example of configuration file](https://code.google.com/p/baoclone/source/browse/examples/ft-60r-sunnyvale.conf).
   * [Programming cable](http://www.ebay.com/itm/RIB-less-USB-Programming-Cable-for-Yaesu-Vertex-FT-60R-VX-6E-VX-6R-VX-7E-VX-7R-/400450667709) for FT-60R on Ebay.com.
