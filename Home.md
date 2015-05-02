@@ -3,7 +3,7 @@ Baoclone is a utility for programming Baofeng radios via a serial or USB program
   * [Baofeng UV-5R family](http://uv5r.net/)
   * [Baofeng UV-B5, UV-B6](http://hamgear.wordpress.com/2012/12/18/review-baofeng-uv-b5-baofeng-uv-b6/)
   * [Baofeng BF-666S, BF-777S, BF-888S](http://hamgear.wordpress.com/2012/08/11/review-baofeng-bf-666s-bf-777s-bf-888s-and-look-alikes/)
-  * [Yaesu FT-60R](Yaesu FT-60R.md)
+  * [Yaesu FT-60R](Yaesu-FT-60R.md)
 
 ### Download ###
   * [baoclone-1.3.zip](http://wiki.baoclone.googlecode.com/git/files/baoclone-1.3.zip) (117 kbytes) - Baoclone release 1.3 binaries for Windows, Linux and Mac OS X.
