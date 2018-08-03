@@ -3,7 +3,6 @@ Baoclone is a utility for programming Baofeng radios via a serial or USB program
   * [Baofeng UV-5R family](http://uv5r.net/)
   * [Baofeng UV-B5, UV-B6](http://hamgear.wordpress.com/2012/12/18/review-baofeng-uv-b5-baofeng-uv-b6/)
   * [Baofeng BF-666S, BF-777S, BF-888S](http://hamgear.wordpress.com/2012/08/11/review-baofeng-bf-666s-bf-777s-bf-888s-and-look-alikes/)
-  * [Yaesu FT-60R](Yaesu-FT-60R)
 
 ### Download ###
   * [baoclone-1.3.zip](https://raw.githubusercontent.com/wiki/sergev/baoclone/files/baoclone-1.3.zip) (117 kbytes) - Baoclone release 1.3 binaries for Windows, Linux and Mac OS X.
@@ -47,7 +46,7 @@ You can use these files as examples or templates.
   * [uv-5r-factory.conf](https://github.com/sergev/baoclone/blob/master/examples/uv-5r-factory.conf) - Factory configuration for UV-5R.
   * [uv-b5-factory.conf](https://github.com/sergev/baoclone/blob/master/examples/uv-b5-factory.conf) - Factory configuration for UV-B5.
   * [bf-888s-factory.conf](https://github.com/sergev/baoclone/blob/master/examples/bf-888s-factory.conf) - Factory configuration for BF-888S.
-  * [uv-5r-sunnyvale.conf](https://github.com/sergev/baoclone/blob/master/examples/uv-5r-sunnyvale.conf), [uv-b5-sunnyvale.conf](https://github.com/sergev/baoclone/blob/master/examples/uv-b5-sunnyvale.conf), [bf-888s-sunnyvale.conf](https://github.com/sergev/baoclone/blob/master/examples/bf-888s-sunnyvale.conf), [ft-60r-sunnyvale.conf](https://github.com/sergev/baoclone/blob/master/examples/ft-60r-sunnyvale.conf) - Configurations of my personal handhelds for south SF Bay Area, CA.
+  * [uv-5r-sunnyvale.conf](https://github.com/sergev/baoclone/blob/master/examples/uv-5r-sunnyvale.conf), [uv-b5-sunnyvale.conf](https://github.com/sergev/baoclone/blob/master/examples/uv-b5-sunnyvale.conf), [bf-888s-sunnyvale.conf](https://github.com/sergev/baoclone/blob/master/examples/bf-888s-sunnyvale.conf) - Configurations of my personal handhelds for south SF Bay Area, CA.
 
 ### Sources ###
 
