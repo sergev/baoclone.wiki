@@ -48,7 +48,7 @@ You can use these files as examples or templates.
   * [uv-b5-factory.conf](https://github.com/sergev/baoclone/blob/master/examples/uv-b5-factory.conf) - Factory configuration for UV-B5.
   * [bf-888s-factory.conf](https://github.com/sergev/baoclone/blob/master/examples/bf-888s-factory.conf) - Factory configuration for BF-888S.
   * [uv-5r-sunnyvale.conf](https://github.com/sergev/baoclone/blob/master/examples/uv-5r-sunnyvale.conf), [uv-b5-sunnyvale.conf](https://github.com/sergev/baoclone/blob/master/examples/uv-b5-sunnyvale.conf), [bf-888s-sunnyvale.conf](https://github.com/sergev/baoclone/blob/master/examples/bf-888s-sunnyvale.conf) - Configurations of my personal handhelds for south SF Bay Area, CA.
-  * [bf-t1-gmrs.conf](https://github.com/sergev/baoclone/blob/master/examples/uv-5r-sunnyvale.conf), [uv-b5-sunnyvale.conf](https://github.com/sergev/baoclone/blob/master/examples/uv-b5-sunnyvale.conf), [bf-888s-sunnyvale.conf](https://github.com/sergev/baoclone/blob/master/examples/bf-t1-gmrs.conf) - Configuration for GMRS.
+  * [bf-t1-gmrs.conf](https://github.com/sergev/baoclone/blob/master/examples/bf-t1-gmrs.conf), [uv-5r-gmrs.conf](https://github.com/sergev/baoclone/blob/master/examples/uv-5r-gmrs.conf), [bf-888s-gmrs.conf](https://github.com/sergev/baoclone/blob/master/examples/bf-888s-gmrs.conf) - Configuration for GMRS.
 
 ### Sources ###
 
